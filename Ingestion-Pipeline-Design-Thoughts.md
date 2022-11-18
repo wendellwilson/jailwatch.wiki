@@ -33,8 +33,8 @@
 * Delayed retry?
 * Log error and retry behavior
 * Mark processed
-Production
+### Production Infa
 - ec2 fargate based api
-Local
+### Local Infa
 - flask app
 
